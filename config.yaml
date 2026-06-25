@@ -1,0 +1,40 @@
+input:
+  path: ./docs/
+  recursive: true
+  file_extensions:
+    - .md
+    - .txt
+
+generation:
+  questions_per_chunk: 3
+  question_types:
+    what: 0.4
+    who: 0.15
+    when: 0.15
+    where: 0.1
+    how: 0.2
+
+quality:
+  enable_dedup: true
+  similarity_threshold: 0.85
+  min_answer_length: 5
+  max_answer_length: 500
+  difficulty_distribution:
+    easy: 0.4
+    medium: 0.4
+    hard: 0.2
+
+output:
+  format: json
+  output_dir: ./output
+  include_metadata: true
+
+llm:
+  model: gpt-4
+  temperature: 0.7
+  max_tokens: 2000
+
+retry:
+  max_retries: 3
+  retry_delay: 1.0
+  exponential_backoff: true
