@@ -2,7 +2,7 @@
 name = "document-question-generator"
 version = "0.1.0"
 description = "Generate factual questions from documents for RAG testing"
-requires-python = ">=3.10"
+requires-python = "==3.12.13"
 dependencies = [
     "openai>=1.0.0",
     "deepeval>=0.21.0",
