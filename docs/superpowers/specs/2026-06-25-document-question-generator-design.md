@@ -158,7 +158,7 @@ Text: {chunk}
 
 Requirements:
 - Questions must be answerable directly from the text
-- Include different question types (what, who, when, where, how)
+- Include different question types (what, who, when, where, how, why)
 - Provide concise answers
 
 Output in JSON format:
@@ -166,7 +166,7 @@ Output in JSON format:
   {
     "question": "...",
     "answer": "...",
-    "question_type": "what|who|when|where|how"
+    "question_type": "what|who|when|where|how|why"
   }
 ]
 ```
